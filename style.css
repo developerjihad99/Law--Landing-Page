@@ -1,0 +1,386 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    min-width: auto;
+    min-height: 100vh;
+}
+
+.header-area{
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header-logo img{
+    width: 150px;
+    height: auto;
+    font-weight: bold;
+    color: black;
+}
+ul{
+    list-style: none;
+    color: black;
+    display: flex;
+    gap: 25px;
+    margin-left: 50%;
+}
+
+ul a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.search{
+color: black;
+font-weight: bold;
+cursor: pointer;
+}
+
+ul a:hover{
+    color: #007BFF;
+}
+
+.hero-area{
+    background-color: #f4f4f4;
+    padding: 30px auto;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20%;
+    margin-left: 15%;
+}
+.hero-text{
+    flex: 1;
+    margin-left: 20px;
+}
+.hero-text h1{
+    font-size: 48px;
+    color:#094B72;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    font-size: 24px;
+    line-height: 158%;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.hero-text button{
+    padding: 15px 20px;
+    font-size: 18px;
+    background-color: #094B72;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.hero-text button:hover{
+    background-color: #007BFF;
+}
+
+.hero-image{
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+
+.hero-companies p{
+    margin-top: 40px;
+}
+.hero-companies-logos{
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    width: 280px;
+    height: auto;
+    font-size: 50px;
+
+}
+
+.service-area{
+    
+    background-color: #F2FCFF;
+    display: flex;
+}
+.service{
+    padding: 50px 30px;
+    
+    justify-content: space-between;
+    align-items:center;
+    align-content: center;
+    gap: 30px;
+    max-height:800px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+    margin-left: 20%;
+}
+.service-title{
+    font-size: 48px;
+}
+.service-desc{
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.single-services{
+    flex:2;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 60px;
+    justify-content: flex-start;
+    margin-left:10%;
+}
+.single-service{
+    background-color: #FCFCFC;
+    border-radius:10px;
+    max-width: 300px;
+    max-height:400px;
+    gap:20px;
+    display:flex;
+    flex-wrap:wrap;
+    padding: 30px;
+}
+
+.single-service img{
+    width: 40px;
+    height: 40px;
+    margin-bottom:px;
+}
+
+.single-service-title{
+    font-family: poppins, sans-serif;
+    font-size: 24px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.single-service-desc{
+    font-size: 18px;
+    line-height: 2rem;
+    color: #666;
+    width: 184px;
+    height: auto;
+}
+
+.achievement-area{
+    background-color: #1282A6;
+    padding: 50px 20px;
+    height: 356px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.achievement-title{
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+.achivement-desc{
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+.achivement-counters{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+}
+.single-counter{
+    flex: 1;
+}
+.achievement-single-counter h3{
+    font-weight: bold;
+    font-size: 48px;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.achievement-single-counter p{
+    font-size: 18px;
+    color: #FFFFFF;
+}
+
+.testi-area{
+    background-color: #F4F4F4;
+    /* padding: 50px 20px; */
+    margin-bottom: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+    padding: 50px 0;
+}
+.testi-title{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+    justify-content: center;
+    align-items: center;
+}
+
+ .testi-clients{
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 600px;
+    height: auto;
+}
+
+.testi-cards{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.single-testi-desc{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.cta-area{
+    background-color: #FFFFFF;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cta-title{
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+}
+.cta-desc{
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    max-width: 500px;
+}
+
+.cta-btn button{
+    padding: 1rem 3rem;
+    font-size: 18px;
+    background-color: #094B72;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.cta-btn button:hover{
+    background-color: #007BFF;
+}
+
+.footer-area{
+    background-color: #0F6E8C;
+    padding: 50px 0;
+}
+.footer{
+    display: flex;
+    padding: 0 10rem;
+    justify-content: space-between;
+
+}
+.footer-menus{
+    display: flex;
+    gap: 5rem;
+    
+}
+
+
+.footer-company, .footer-product, .footer-support{
+    flex-direction: column;
+    
+}
+.footer-items{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+}
+
+
+
+.footer-single-section h2{
+    margin-bottom: 20px;
+    justify-content: center;
+    color: #F4F4F4;
+}
+
+.footer-items{
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-items a{
+    color: #EEEFF4;
+}
+.footer-items a:hover{
+    color: #fff8e1;
+}
+.copy-area{
+    background-color: #05546D;
+    padding: 30px 0;
+}
+.copyright{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.copy-text{
+    color: #D9DBE1;
+    font-size: 14px;
+    font-weight:400;
+}
+.copy-social-icons a{
+    color: #FFFFFF;
+}
+.copy-social-icons a:hover{
+    color:#007BFF;
+}
+.copy-social-icons {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
